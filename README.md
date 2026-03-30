@@ -1,16 +1,89 @@
-# React + Vite
+# Vibe.Studio – High-End Visual Explorer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Vibe.Studio is a modern image discovery platform built using React and powered by the Pexels API.
+It focuses on delivering a clean, fast, and visually refined user experience with smooth interactions and responsive design.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## React Compiler
+* Image search using Pexels API
+* Category-based exploration (e.g., Cyberpunk, Zen, Industrial)
+* Save and like images (client-side state)
+* High-resolution image download
+* Fullscreen preview modal
+* Pagination with load more functionality
+* Smooth UI animations using Framer Motion
+* Responsive and optimized layout
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React.js (Functional Components and Hooks)
+* Framer Motion
+* Axios
+* Tailwind CSS
+* Pexels API
+
+---
+
+## Installation
+
+Clone the repository:
+
+git clone https://github.com/your-username/vibe-studio.git
+
+Navigate to the project directory:
+
+cd vibe-studio
+
+Install dependencies:
+
+npm install
+
+Start the development server:
+
+npm run dev
+
+---
+
+---
+
+## Project Structure
+
+src/
+components/
+App.jsx
+assets/
+
+---
+
+## Usage
+
+* Enter a search query to explore images
+* Use the random mood button for category-based discovery
+* Click on any image to view details
+* Download or save images directly
+
+---
+
+## Future Improvements
+
+* User authentication system
+* Cloud-based saved collections
+* AI-based image recommendations
+* Performance enhancements
+
+---
+
+## Author
+
+Abhishek Sisodiya
+Fullstack Developer
+
+---
+
+## License
+
+This project is for educational and portfolio purposes.
